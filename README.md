@@ -1,239 +1,303 @@
-<!-- ======================= HEADER ======================= --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=220&section=header&text=RONAK%20JAIN&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20%7C%20Data%20Science%20%7C%20Deep%20Learning&descAlignY=58&descSize=20" width="100%"/><br><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=800&lines=Aspiring+AI%2FML+%26+Data+Science+Engineer;Building+Intelligent+Solutions+with+Python;Machine+Learning+%7C+Deep+Learning+%7C+Computer+Vision;Turning+Data+into+Real-World+Impact;Always+Learning+%7C+Always+Building+%7C+Always+Improving" alt="Typing SVG"/><br><br>
+<div align="center">
+
+# RONAK JAIN
+
+### AI/ML ENGINEER • DATA SCIENCE • COMPUTER VISION
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;Turning+Data+into+Decisions;Machine+Learning+%7C+Deep+Learning+%7C+Computer+Vision;From+Ideas+%E2%86%92+Models+%E2%86%92+Production" />
+
+<br>
 
 <a href="https://github.com/Ronakjain935">
-<img src="https://img.shields.io/github/followers/Ronakjain935?label=Followers&style=for-the-badge&logo=github&color=181717"/>
-</a><a href="https://github.com/Ronakjain935?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-15-181717?style=for-the-badge&logo=github"/>
-</a><a href="https://www.linkedin.com/in/ronak-jain935">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a></div>---
+<img src="https://img.shields.io/badge/GitHub-Ronakjain935-0f172a?style=flat-square&logo=github"/>
+</a>
 
-👋 Hello, I'm Ronak Jain
+<a href="https://www.linkedin.com/in/ronak-jain935">
+<img src="https://img.shields.io/badge/LinkedIn-Ronak%20Jain-0f172a?style=flat-square&logo=linkedin"/>
+</a>
 
-<div align="center">🚀 Aspiring AI/ML & Data Science Engineer
-
-B.Tech Computer Science Engineering Student | AI/ML Enthusiast | Python Developer
-
-</div>I am passionate about designing and developing intelligent, data-driven applications that solve practical real-world problems.
-
-My primary interests include:
-
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Deep Learning & Neural Networks
-- 👁️ Computer Vision
-- 📊 Data Science & Data Analytics
-- 🧬 Generative AI
-- 🌐 AI-powered Web Applications
-- 🚀 Machine Learning Deployment
-
-«My mission: Transform data into intelligent systems that create measurable real-world impact.»
+</div>
 
 ---
 
-🧑‍💻 Developer Snapshot
+## 👨‍💻 ABOUT ME
 
-┌─────────────────────────────────────────────────────────┐
-│                    RONAK JAIN                            │
-├─────────────────────────────────────────────────────────┤
-│ 🎓 Education      → B.Tech Computer Science Engineering │
-│ 🤖 Focus           → AI / ML / Data Science             │
-│ 🐍 Primary         → Python                             │
-│ 🧠 Interests       → ML • DL • CV • GenAI              │
-│ 🌐 Development     → Flask • Streamlit • Web            │
-│ 📊 Data            → Pandas • NumPy • SQL               │
-│ 🚀 Goal            → AI/ML & Data Science Engineer      │
-└─────────────────────────────────────────────────────────┘
+```text
+Ronak Jain
+├── Computer Science Engineering
+├── Artificial Intelligence
+├── Machine Learning
+├── Data Science
+├── Deep Learning
+└── Computer Vision
+```
+
+I'm a **Computer Science Engineering student** passionate about building intelligent, data-driven applications using **Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision**.
+
+I enjoy transforming real-world problems into practical software solutions and continuously improving my skills through projects and experimentation.
+
+### 🎯 Current Focus
+
+`Machine Learning` · `Deep Learning` · `Computer Vision` · `Generative AI` · `MLOps`
 
 ---
 
-🛠️ Technology Arsenal
+## 🧠 WHAT I BUILD
 
-💻 Programming
+|         AI / ML        | Computer Vision |     Data Science    |
+| :--------------------: | :-------------: | :-----------------: |
+|    Predictive Models   |  Image Analysis |         EDA         |
+|     Classification     |  Pose Detection |    Data Cleaning    |
+|       Regression       |  Deep Learning  |    Visualization    |
+| Recommendation Systems |      OpenCV     | Feature Engineering |
 
-<p align="center"><img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,sql&perline=7" /></p>🤖 AI / Machine Learning
+---
 
-<p align="center"><img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&perline=6" /><br><br>
+## 🛠️ TECH STACK
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql"/>
+</p>
+
+### AI / Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv"/>
+</p>
+
+<p>
 
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white"/></p>📊 Data Science
-
-<p align="center"><img src="https://skillicons.dev/icons?i=python&perline=5"/><br><br>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/></p>🌐 Development & Deployment
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=flask,streamlit,git,github,vscode,docker&perline=6" /></p>---
+</p>
 
-🚀 Featured Projects
+### Development & Tools
 
-<div align="center">🏋️ AI Real-Time Gym Coach
-
-<a href="https://github.com/Ronakjain935/AI_REAL-TIME_GYM_COACH"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ronakjain935&repo=AI_REAL-TIME_GYM_COACH&theme=tokyonight&hide_border=true"/></a>Computer Vision • MediaPipe • OpenCV • Streamlit • Machine Learning
-
-Real-time fitness coaching system using pose estimation and computer vision to analyze exercises and provide intelligent feedback.
+<p>
+<img src="https://skillicons.dev/icons?i=flask,streamlit,git,github,vscode,docker"/>
+</p>
 
 ---
 
-🤖 AI Personal Assistant
+# 🚀 FEATURED PROJECTS
 
-<a href="https://github.com/Ronakjain935/AI-PERSONAL-ASSISTANT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ronakjain935&repo=AI-PERSONAL-ASSISTANT&theme=tokyonight&hide_border=true"/></a>Python • Flask • AI APIs • Web Development
+### 🩻 AI Chest X-Ray Detection
 
-AI-powered personal assistant capable of conversational interaction and real-time intelligent responses.
+**Computer Vision • Deep Learning • Medical AI**
 
----
+AI-based medical image analysis system designed to identify abnormalities from chest X-ray images.
 
-🌱 PlantVerse AI
-
-<a href="https://github.com/Ronakjain935/NURSING_MANAGEMENT_SYSTEM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ronakjain935&repo=NURSING_MANAGEMENT_SYSTEM&theme=tokyonight&hide_border=true"/></a>AI • Computer Vision • Machine Learning • E-Commerce
-
-AI-powered nursery and plant-care platform combining intelligent recommendations, plant assistance and digital nursery management.
+**Technologies:**
+`Python` `TensorFlow` `PyTorch` `OpenCV` `Deep Learning`
 
 ---
 
-🚗 Car Price Prediction
+### 🏋️ AI Real-Time Gym Coach
 
-<a href="https://github.com/Ronakjain935/CAR-PRICE-PREDICTION-PROJECT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ronakjain935&repo=CAR-PRICE-PREDICTION-PROJECT&theme=tokyonight&hide_border=true"/></a>Python • Machine Learning • Data Analysis • Regression
+**Computer Vision • Pose Estimation • AI**
 
-Machine-learning model for predicting automobile prices using vehicle-related features.
+Real-time fitness assistant that analyzes body posture and exercise movements using computer vision.
 
----
-
-🌾 Crop Recommendation System
-
-<a href="https://github.com/Ronakjain935/Crop-recomendation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ronakjain935&repo=Crop-recomendation&theme=tokyonight&hide_border=true"/></a>Python • Machine Learning • Pandas • NumPy
-
-Intelligent crop recommendation system based on agricultural and environmental parameters.
-
-</div>---
-
-🧠 AI / ML Learning Roadmap
-
-                    ┌──────────────────┐
-                    │   DATA SCIENCE   │
-                    └────────┬─────────┘
-                             │
-              ┌──────────────┴──────────────┐
-              ↓                             ↓
-       MACHINE LEARNING              DATA ANALYTICS
-              │                             │
-              ↓                             ↓
-       DEEP LEARNING                    SQL / EDA
-              │
-       ┌──────┴───────┐
-       ↓              ↓
- COMPUTER VISION    NLP / GenAI
-       │              │
-       └──────┬───────┘
-              ↓
-      PRODUCTION AI SYSTEMS
+**Technologies:**
+`Python` `OpenCV` `MediaPipe` `Streamlit`
 
 ---
 
-📈 GitHub Analytics
+### 🏥 MediRecord — Smart EMR
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Ronakjain935&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ronakjain935&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/></div><br><div align="center"><img src="https://streak-stats.demolab.com?user=Ronakjain935&theme=tokyonight&hide_border=true" width="70%"/></div>---
+**Healthcare • Web Application • Data Management**
 
-🐍 Contribution Activity
+Smart Electronic Medical Record platform designed to simplify patient information and clinical record management.
 
-<div align="center"><img src="https://raw.githubusercontent.com/Ronakjain935/Ronakjain935/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/></div>---
+**Technologies:**
+`Python` `Flask` `SQL` `HTML` `CSS` `JavaScript`
 
-📊 Contribution Graph
-
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Ronakjain935&theme=tokyo-night&hide_border=true&area=true" width="100%"/></div>---
-
-🎯 Current Focus
-
-<table>
-<tr>
-<td width="50%">🔬 Learning
-
-- Advanced Machine Learning
-- Deep Learning
-- Computer Vision
-- Generative AI
-- NLP
-- MLOps
-- Model Deployment
-
-</td><td width="50%">🚀 Building
-
-- AI-powered applications
-- ML prediction systems
-- Computer vision solutions
-- Data analytics dashboards
-- Production-ready AI platforms
-- Intelligent automation tools
-
-</td>
-</tr>
-</table>---
-
-💼 Recruiter Snapshot
-
-Area| Skills
-Programming| Python, C++, JavaScript, SQL
-Machine Learning| Scikit-learn, Regression, Classification, Model Evaluation
-Deep Learning| TensorFlow, PyTorch, Neural Networks
-Computer Vision| OpenCV, MediaPipe, Image Processing
-Data Science| Pandas, NumPy, Matplotlib, Seaborn, EDA
-Web Development| Flask, Streamlit, HTML, CSS, JavaScript
-Tools| Git, GitHub, VS Code, Jupyter
-Interests| AI, ML, Deep Learning, Computer Vision, GenAI
+🔗 **Live:** https://medirecord-x0jg.onrender.com/login
 
 ---
 
-🏆 What I Bring
+### 🌱 PlantVerse AI
 
-                         ┌──────────────────────┐
-                         │     RONAK JAIN       │
-                         └──────────┬───────────┘
-                                    │
-             ┌──────────────────────┼──────────────────────┐
-             ↓                      ↓                      ↓
-       PROBLEM SOLVING          AI / ML                 DEVELOPMENT
-             │                      │                      │
-             ↓                      ↓                      ↓
-       Real-world Ideas       Intelligent Models      Web Applications
-             │                      │                      │
-             └──────────────────────┼──────────────────────┘
-                                    ↓
-                           PRACTICAL AI SOLUTIONS
+**AI • Plant Care • Intelligent Applications**
+
+AI-powered nursery and plant-care platform combining intelligent assistance, recommendations, and digital plant management.
+
+**Technologies:**
+`AI` `Machine Learning` `Computer Vision` `Web Development`
 
 ---
 
-🌟 My Development Philosophy
+### 🌾 Crop Recommendation System
 
-«Learn deeply. Build consistently. Solve meaningful problems.»
+**Machine Learning • Agriculture • Data Science**
 
-I believe the best way to learn technology is to build real projects, experiment with ideas, analyze failures, and continuously improve.
+Machine-learning system that recommends suitable crops based on soil and environmental parameters.
 
-Learn
+**Technologies:**
+`Python` `Pandas` `NumPy` `Scikit-learn`
+
+---
+
+## 🔬 HOW I SOLVE PROBLEMS
+
+```text
+                 REAL-WORLD PROBLEM
+                         │
+                         ▼
+                 UNDERSTAND PROBLEM
+                         │
+                         ▼
+                    COLLECT DATA
+                         │
+                         ▼
+                   DATA ANALYSIS
+                         │
+                         ▼
+                 FEATURE ENGINEERING
+                         │
+                         ▼
+                  MODEL TRAINING
+                         │
+                         ▼
+                  MODEL EVALUATION
+                         │
+                         ▼
+                    DEPLOYMENT
+                         │
+                         ▼
+                       IMPACT
+```
+
+---
+
+## 📚 CURRENTLY LEARNING
+
+```yaml
+Artificial Intelligence:
+  - Generative AI
+  - Large Language Models
+  - Computer Vision
+  - NLP
+
+Machine Learning:
+  - Advanced Machine Learning
+  - Feature Engineering
+  - Model Optimization
+  - Model Evaluation
+
+Engineering:
+  - MLOps
+  - Model Deployment
+  - Scalable AI Applications
+```
+
+---
+
+# 📊 GITHUB ANALYTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Ronakjain935&show_icons=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8&include_all_commits=true" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ronakjain935&layout=compact&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&langs_count=8" height="170"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Ronakjain935&hide_border=true&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b" width="70%"/>
+
+</div>
+
+---
+
+# 📈 CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ronakjain935&bg_color=0f172a&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+# 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ronakjain935/Ronakjain935/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+# 💡 MY DEVELOPMENT PHILOSOPHY
+
+> **Learn deeply. Build consistently. Solve meaningful problems.**
+
+I believe the best way to learn technology is to build real projects, experiment with ideas, understand failures, and continuously improve.
+
+```text
+LEARN
   ↓
-Experiment
+EXPERIMENT
   ↓
-Build
+BUILD
   ↓
-Deploy
+DEPLOY
   ↓
-Analyze
+ANALYZE
   ↓
-Improve
+IMPROVE
   ↓
-Repeat 🔁
+REPEAT 🔁
+```
 
 ---
 
-🤝 Let's Connect
+# 🎯 CAREER GOAL
 
-<div align="center"><a href="https://github.com/Ronakjain935">
+<div align="center">
+
+### DATA → INTELLIGENCE → SOFTWARE → IMPACT
+
+<br>
+
+**Aspiring AI/ML & Data Science Engineer**
+
+</div>
+
+---
+
+# 🤝 LET'S CONNECT
+
+<div align="center">
+
+<a href="https://github.com/Ronakjain935">
 <img src="https://img.shields.io/badge/GitHub-Ronakjain935-181717?style=for-the-badge&logo=github"/>
-</a><a href="https://www.linkedin.com/in/ronak-jain935">
+</a>
+
+<a href="https://www.linkedin.com/in/ronak-jain935">
 <img src="https://img.shields.io/badge/LinkedIn-Ronak%20Jain-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a></div>---
+</a>
 
-<div align="center">💡 "Turning Data Into Intelligence."
+</div>
 
-<br><img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=120&section=footer"/></div>
+<br>
+
+<div align="center">
+
+### BUILD • LEARN • EXPERIMENT • DEPLOY
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:38bdf8&height=100&section=footer"/>
+
+</div>
