@@ -1,20 +1,12 @@
+# 👨‍💻 RONAK JAIN
+### AI/ML ENGINEER | DATA SCIENTIST | FULL STACK DEVELOPER
+
 <div align="center">
 
-# RONAK JAIN
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;Turning+Data+into+Decisions;Machine+Learning+%7C+Deep+Learning;Computer+Vision+%7C+Generative+AI;From+Ideas+to+Production" />
 
-### AI/ML ENGINEER • DATA SCIENCE • COMPUTER VISION
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems;Turning+Data+into+Decisions;Machine+Learning+%7C+Deep+Learning+%7C+Computer+Vision;From+Ideas+%E2%86%92+Models+%E2%86%92+Production" />
-
-<br>
-
-<a href="https://github.com/Ronakjain935">
-<img src="https://img.shields.io/badge/GitHub-Ronakjain935-0f172a?style=flat-square&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/ronak-jain935">
-<img src="https://img.shields.io/badge/LinkedIn-Ronak%20Jain-0f172a?style=flat-square&logo=linkedin"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Ronakjain935-181717?style=for-the-badge&logo=github)](https://github.com/Ronakjain935)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ronak%20Jain-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ronak-jain935)
 
 </div>
 
@@ -22,179 +14,142 @@
 
 ## 👨‍💻 ABOUT ME
 
-```text
-Ronak Jain
-├── Computer Science Engineering
-├── Artificial Intelligence
-├── Machine Learning
-├── Data Science
-├── Deep Learning
-└── Computer Vision
-```
+I'm Ronak Jain, a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, Data Science, and Full Stack Development.
 
-I'm a **Computer Science Engineering student** passionate about building intelligent, data-driven applications using **Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision**.
+I enjoy building practical AI-powered applications, developing predictive models, solving real-world problems, and transforming data into meaningful insights.
 
-I enjoy transforming real-world problems into practical software solutions and continuously improving my skills through projects and experimentation.
+- 🎓 B.Tech Computer Science Engineering
+- 🤖 Interested in AI, ML, Deep Learning, and Generative AI
+- 📊 Passionate about Data Science and Predictive Analytics
+- 👁️ Exploring Computer Vision and Intelligent Systems
+- 💻 Building end-to-end web and AI applications
+- 🚀 Always learning, experimenting, and building new projects
 
 ### 🎯 Current Focus
 
-`Machine Learning` · `Deep Learning` · `Computer Vision` · `Generative AI` · `MLOps`
-
----
-
-## 🧠 WHAT I BUILD
-
-|         AI / ML        | Computer Vision |     Data Science    |
-| :--------------------: | :-------------: | :-----------------: |
-|    Predictive Models   |  Image Analysis |         EDA         |
-|     Classification     |  Pose Detection |    Data Cleaning    |
-|       Regression       |  Deep Learning  |    Visualization    |
-| Recommendation Systems |      OpenCV     | Feature Engineering |
+`Machine Learning` · `Deep Learning` · `Computer Vision` · `Generative AI` · `RAG` · `AI Agents` · `Full Stack Development`
 
 ---
 
 ## 🛠️ TECH STACK
 
 ### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql"/>
-</p>
+### AI / Machine Learning / Data Science
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
 
-### AI / Machine Learning
+### Web Development & Frameworks
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv"/>
-</p>
-
-<p>
-
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
-
-</p>
-
-### Development & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=flask,streamlit,git,github,vscode,docker"/>
-</p>
+### Tools & Technologies
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
 # 🚀 FEATURED PROJECTS
 
-### 🩻 AI Chest X-Ray Detection
+### 🌊 1. FloodAI – AI-Powered Flood Prediction
+**Artificial Intelligence | Machine Learning | Disaster Management**
 
-**Computer Vision • Deep Learning • Medical AI**
+An AI/ML-based project focused on flood prediction and risk analysis using environmental and rainfall-related data. Designed to support early warnings and improve disaster preparedness.
 
-AI-based medical image analysis system designed to identify abnormalities from chest X-ray images.
+🔗 **GitHub:** [FloodAI Repository](https://github.com/Ronakjain935/flood-ai)
 
-**Technologies:**
-`Python` `TensorFlow` `PyTorch` `OpenCV` `Deep Learning`
+### 🩻 2. AI Chest X-Ray Detection
+**Deep Learning | Computer Vision | Medical AI**
 
----
+AI-powered medical image classification system designed to analyze chest X-ray images and identify potential abnormalities.
 
-### 🏋️ AI Real-Time Gym Coach
+**Technologies:** Python, TensorFlow, PyTorch, OpenCV
 
-**Computer Vision • Pose Estimation • AI**
+### 🏋️ 3. AI Real-Time Gym Coach
+**Computer Vision | Pose Estimation | Fitness AI**
 
-Real-time fitness assistant that analyzes body posture and exercise movements using computer vision.
+An intelligent fitness assistant that analyzes exercise movements and body posture using real-time pose detection.
 
-**Technologies:**
-`Python` `OpenCV` `MediaPipe` `Streamlit`
+**Technologies:** Python, OpenCV, MediaPipe, Streamlit
 
----
+### 🏥 4. MediRecord – Smart EMR
+**Healthcare | Full Stack Development | Database Management**
 
-### 🏥 MediRecord — Smart EMR
+A smart Electronic Medical Record platform designed to manage patient information and digital clinical records.
 
-**Healthcare • Web Application • Data Management**
+🔗 **Live Demo:** [MediRecord](https://medirecord-x0jg.onrender.com/login)
 
-Smart Electronic Medical Record platform designed to simplify patient information and clinical record management.
+**Technologies:** Python, Flask, SQL, HTML, CSS, JavaScript
 
-**Technologies:**
-`Python` `Flask` `SQL` `HTML` `CSS` `JavaScript`
+### 🌱 5. PlantVerse AI
+**Artificial Intelligence | Plant Care | Web Development**
 
-🔗 **Live:** https://medirecord-x0jg.onrender.com/login
+An AI-powered plant-care platform combining intelligent assistance, recommendations, and digital plant management.
 
----
+### 🌾 6. Crop Recommendation System
+**Machine Learning | Data Science | Agriculture**
 
-### 🌱 PlantVerse AI
+A machine learning application that recommends suitable crops based on soil and environmental parameters.
 
-**AI • Plant Care • Intelligent Applications**
-
-AI-powered nursery and plant-care platform combining intelligent assistance, recommendations, and digital plant management.
-
-**Technologies:**
-`AI` `Machine Learning` `Computer Vision` `Web Development`
+**Technologies:** Python, Pandas, NumPy, Scikit-learn
 
 ---
 
-### 🌾 Crop Recommendation System
-
-**Machine Learning • Agriculture • Data Science**
-
-Machine-learning system that recommends suitable crops based on soil and environmental parameters.
-
-**Technologies:**
-`Python` `Pandas` `NumPy` `Scikit-learn`
-
----
-
-## 🔬 HOW I SOLVE PROBLEMS
+## 🔬 MY DEVELOPMENT WORKFLOW
 
 ```text
-                 REAL-WORLD PROBLEM
-                         │
-                         ▼
-                 UNDERSTAND PROBLEM
-                         │
-                         ▼
-                    COLLECT DATA
-                         │
-                         ▼
-                   DATA ANALYSIS
-                         │
-                         ▼
-                 FEATURE ENGINEERING
-                         │
-                         ▼
-                  MODEL TRAINING
-                         │
-                         ▼
-                  MODEL EVALUATION
-                         │
-                         ▼
-                    DEPLOYMENT
-                         │
-                         ▼
-                       IMPACT
+        REAL-WORLD PROBLEM
+                |
+                ▼
+          DATA COLLECTION
+                |
+                ▼
+          DATA CLEANING
+                |
+                ▼
+          DATA ANALYSIS
+                |
+                ▼
+       FEATURE ENGINEERING
+                |
+                ▼
+          MODEL TRAINING
+                |
+                ▼
+         MODEL EVALUATION
+                |
+                ▼
+           DEPLOYMENT
+                |
+                ▼
+          REAL-WORLD IMPACT
 ```
 
 ---
 
 ## 📚 CURRENTLY LEARNING
 
-```yaml
-Artificial Intelligence:
-  - Generative AI
-  - Large Language Models
-  - Computer Vision
-  - NLP
-
-Machine Learning:
-  - Advanced Machine Learning
-  - Feature Engineering
-  - Model Optimization
-  - Model Evaluation
-
-Engineering:
-  - MLOps
-  - Model Deployment
-  - Scalable AI Applications
-```
+- Generative AI and Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Prompt Engineering
+- Advanced Machine Learning
+- Deep Learning and Neural Networks
+- Model Deployment and MLOps
+- Scalable AI Applications
 
 ---
 
@@ -206,11 +161,7 @@ Engineering:
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ronakjain935&layout=compact&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&langs_count=8" height="170"/>
 
-</div>
-
-<br>
-
-<div align="center">
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=Ronakjain935&hide_border=true&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b" width="70%"/>
 
@@ -218,7 +169,7 @@ Engineering:
 
 ---
 
-# 📈 CONTRIBUTION GRAPH
+## 📈 CONTRIBUTION GRAPH
 
 <div align="center">
 
@@ -228,7 +179,7 @@ Engineering:
 
 ---
 
-# 🐍 CONTRIBUTION SNAKE
+## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
@@ -238,66 +189,10 @@ Engineering:
 
 ---
 
-# 💡 MY DEVELOPMENT PHILOSOPHY
+## 💡 MY DEVELOPMENT PHILOSOPHY
 
-> **Learn deeply. Build consistently. Solve meaningful problems.**
-
-I believe the best way to learn technology is to build real projects, experiment with ideas, understand failures, and continuously improve.
+> Learn deeply. Build consistently. Solve meaningful problems.
 
 ```text
-LEARN
-  ↓
-EXPERIMENT
-  ↓
-BUILD
-  ↓
-DEPLOY
-  ↓
-ANALYZE
-  ↓
-IMPROVE
-  ↓
-REPEAT 🔁
-```
-
----
-
-# 🎯 CAREER GOAL
-
-<div align="center">
-
-### DATA → INTELLIGENCE → SOFTWARE → IMPACT
-
-<br>
-
-**Aspiring AI/ML & Data Science Engineer**
-
-</div>
-
----
-
-# 🤝 LET'S CONNECT
-
-<div align="center">
-
-<a href="https://github.com/Ronakjain935">
-<img src="https://img.shields.io/badge/GitHub-Ronakjain935-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/ronak-jain935">
-<img src="https://img.shields.io/badge/LinkedIn-Ronak%20Jain-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-### BUILD • LEARN • EXPERIMENT • DEPLOY
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:38bdf8&height=100&section=footer"/>
-
-</div>
+LEARN → EXPERIMENT → BUILD
+  ↑
